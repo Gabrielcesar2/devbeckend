@@ -1,0 +1,17 @@
+br\unipar\backend\controleestoque\ControleestoqueApplication.class
+br\unipar\backend\controleestoque\model\Usuario.class
+br\unipar\backend\controleestoque\service\ProdutoService.class
+br\unipar\backend\controleestoque\service\BrasilAPIService.class
+br\unipar\backend\controleestoque\config\JpaConfiguration.class
+br\unipar\backend\controleestoque\model\Produto.class
+br\unipar\backend\controleestoque\controller\ProdutoController.class
+br\unipar\backend\controleestoque\service\UsuarioService.class
+br\unipar\backend\controleestoque\security\SecurityConfiguration.class
+br\unipar\backend\controleestoque\service\InicializacaoApplication.class
+br\unipar\backend\controleestoque\dto\DadosAutenticacaoDTO.class
+br\unipar\backend\controleestoque\security\SecurityFilter.class
+br\unipar\backend\controleestoque\dao\ProdutoDAO.class
+br\unipar\backend\controleestoque\controller\LoginController.class
+br\unipar\backend\controleestoque\dao\UsuarioDAO.class
+br\unipar\backend\controleestoque\scheduler\EstoqueScheduler.class
+br\unipar\backend\controleestoque\security\TokenService.class

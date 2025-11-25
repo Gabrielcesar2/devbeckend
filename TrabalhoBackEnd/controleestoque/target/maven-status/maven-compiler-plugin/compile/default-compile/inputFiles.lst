@@ -1,0 +1,17 @@
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\config\JpaConfiguration.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\ControleestoqueApplication.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\controller\LoginController.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\controller\ProdutoController.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\dao\ProdutoDAO.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\dao\UsuarioDAO.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\dto\DadosAutenticacaoDTO.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\model\Produto.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\model\Usuario.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\scheduler\EstoqueScheduler.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\security\SecurityConfiguration.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\security\SecurityFilter.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\security\TokenService.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\service\BrasilAPIService.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\service\InicializacaoApplication.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\service\ProdutoService.java
+C:\Users\Usuário\Desktop\TrabalhoBackEnd\controleestoque\src\main\java\br\unipar\backend\controleestoque\service\UsuarioService.java
